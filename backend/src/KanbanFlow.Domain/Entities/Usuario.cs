@@ -1,0 +1,13 @@
+namespace KanbanFlow.Domain.Entities;
+
+using KanbanFlow.Domain.Common;
+
+public class Usuario : BaseEntity
+{
+    public string Nome { get; set; } = string.Empty;
+    public string Email { get; set; } = string.Empty;
+    public string SenhaHash { get; set; } = string.Empty;
+    public string? RefreshToken { get; set; }
+    public DateTime? RefreshTokenExpiraEm { get; set; }
+    public ICollection<Projeto> Projetos { get; set; } = new List<Projeto>();
+}
