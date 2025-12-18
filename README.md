@@ -1,4 +1,4 @@
-# KanbanFlow
+# Flux
 
 Sistema completo de gerenciamento de tarefas estilo Kanban com drag-and-drop, desenvolvido com Next.js (frontend) e .NET 8 (backend).
 
